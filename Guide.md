@@ -274,7 +274,7 @@ set colorcolumn=+1
 |(X11の) Selection|セレクション||
 |external command|外部プログラム| `:!` で使用するような `ls` や `cat` などの普通のプログラム。Vim コマンドと区別するためこう訳す|
 |Introduction|はじめに||
-|default|標準設定、標準の、初期設定、デフォルト|なるべく「デフォルト」はさけたい (**nested memo:** why?)|
+|default|デフォルト、既定||
 |forward/backward|前方/後方||
 |before/after|前/後ろ|誤: 前方/後方|
 |{not in Vi}|{Vi にはない}||
