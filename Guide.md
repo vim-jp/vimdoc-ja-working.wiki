@@ -322,7 +322,9 @@ Insert mode                     挿入モード
     Replace mode                置換モード
     Virtual Replace mode        仮想置換モード
 Command-line mode               コマンドラインモード
+    Insert/Overstrike           挿入/上書き
 Ex mode                         Exモード
+    Insert/Overstrike           挿入/上書き
 Terminal-Job mode               端末ジョブモード
 ```
 
