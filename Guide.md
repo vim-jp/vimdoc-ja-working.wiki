@@ -280,7 +280,7 @@ set colorcolumn=+1
 |default|デフォルト、既定||
 |forward/backward|前方/後方||
 |before/after|前/後ろ|誤: 前方/後方|
-|{not in Vi}|{Vi にはない}||
+|{not in Vi}|{Vi にはない}|[8.1.1280](https://github.com/vim/vim/commit/25c9c680ec4dfbb51f4ef21c3460a48d3c67ffc8) で削除された|
 
 
 ### カッコ
