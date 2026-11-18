@@ -182,6 +182,24 @@ set formatoptions+=mB          " または mM
 set smartindent
 ```
 
+但し、上記設定で help 原文(*.txt)を整形すると 79 桁になる場合があり、autofmt 未導入のユーザーと挙動が変わってしまうので、help 原文を整形する可能性のある人は以下の設定をしておいた方が良い。
+
+```vim
+" 拡張子が .txt かつファイルタイプが help の時は 0 にする
+function! s:SetAutofmt() abort
+  if expand('%:e') ==# 'txt' && &filetype ==# 'help'
+    let b:autofmt_allow_over_tw = 0
+  else
+    let b:autofmt_allow_over_tw = 1
+  endif
+endfunction
+
+augroup AutofmtForHelp
+  autocmd!
+  autocmd FileType * call s:SetAutofmt()
+augroup END
+```
+
 `formatoptions` には `mB` または `mM` を含めること。`mB` の場合は、行連結時にシングルバイト文字とマルチバイト文字の間に空白が入るが、`mM` の場合は空白は入らない。現時点ではシングルバイト文字とマルチバイト文字の間に空白を入れるかどうかは統一されていないため、整形時には周辺の文章に合わせて手動で調整が必要になる場合がある。
 
 autofmt の代わりに [JpFormat.vim](https://sites.google.com/site/fudist/Home/jpformat) を使ってもよい。
